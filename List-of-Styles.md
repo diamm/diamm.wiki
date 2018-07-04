@@ -53,4 +53,4 @@ i.e.
 
 Internal section of a longer work give main title in [ ]:
 i.e.
-Procul recedant [Te lucis ante terminum]
+* Procul recedant [Te lucis ante terminum]
